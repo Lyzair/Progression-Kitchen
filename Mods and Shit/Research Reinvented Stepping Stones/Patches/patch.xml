@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+<!--
+	Research Reinvented: Stepping Stones (RR:SS) repositions vanilla research projects to its
+	own grid layout - notably moving Electricity to X=5.00,Y=3.00 (from vanilla's X=4.00,Y=3.00).
+	Ferny_ElectricStove was placed at the vanilla Electricity's old neighboring cell, X=5.00,Y=3.00,
+	which now lands on top of RR:SS's repositioned Electricity node. Move it one cell right.
+-->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="Ferny_ElectricStove"]/researchViewX</xpath>
+		<value>
+			<researchViewX>6.00</researchViewX>
+		</value>
+	</Operation>
+
+<!--
+	RR:SS also moves SterileMaterials to X=4.00,Y=5.00 (from vanilla's X=6.00,Y=0.90).
+	Ferny_GriffonBerryWine was placed at X=4.00,Y=5.00, which now collides with RR:SS's
+	repositioned SterileMaterials. Move it one cell right.
+-->
+
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ResearchProjectDef[defName="Ferny_GriffonBerryWine"]/researchViewX</xpath>
+		<value>
+			<researchViewX>5.00</researchViewX>
+		</value>
+	</Operation>
+
+</Patch>
