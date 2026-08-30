@@ -37,5 +37,6 @@
     <li IfModActiveAll="vanillaexpanded.vcooke,vanillaexpanded.vbrewe">Mods and Shit/VCE + VBE</li>
     <li IfModActiveAll="argon.vcemp">Mods and Shit/VCE Argon Meals Patch</li>
     <li IfModActive="badoaks.meatonastick.expansion">Mods and Shit/Meat On A Stick Expansion</li>
+    <li IfModActive="PeteTimesSix.ResearchReinvented.SteppingStones">Mods and Shit/Research Reinvented Stepping Stones</li>
   </v1.5>
 </loadFolders>
