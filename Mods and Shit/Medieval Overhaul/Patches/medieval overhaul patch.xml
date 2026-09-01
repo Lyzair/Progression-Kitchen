@@ -285,24 +285,24 @@
             <label>searing brazier</label>
           </value>
         </li>
-        <li Class="PatchOperationReplace">
-          <xpath>/Defs/RecipeDef[contains(defName, "VCE_CookGrillFine")]/researchPrerequisites</xpath>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/RecipeDef[contains(defName, "VCE_CookGrillFine")]</xpath>
           <value>
             <researchPrerequisites>
               <li>VCE_Grilling</li>
             </researchPrerequisites>
           </value>
         </li>
-        <li Class="PatchOperationReplace">
-          <xpath>/Defs/RecipeDef[starts-with(defName, "VCE_CookGrillLavish")]/researchPrerequisites</xpath>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/RecipeDef[starts-with(defName, "VCE_CookGrillLavish")]</xpath>
           <value>
             <researchPrerequisites>
               <li>VCE_Grilling</li>
             </researchPrerequisites>
           </value>
         </li>
-        <li Class="PatchOperationReplace">
-          <xpath>/Defs/RecipeDef[defName="VCE_CookGrillGourmet"]/researchPrerequisites</xpath>
+        <li Class="PatchOperationAdd">
+          <xpath>/Defs/RecipeDef[defName="VCE_CookGrillGourmet"]</xpath>
           <value>
             <researchPrerequisites>
               <li>VCE_Grilling</li>
