@@ -106,13 +106,16 @@
     </value>
   </Operation>
   <!-- Rusting cooking table -->
+  <!-- Medieval Overhaul no longer ships a standalone DankPyon_RusticCookingTable ThingDef; it
+       retextures vanilla's FueledStove instead (see MedievalOverhaul's
+       1.6/Patches/Core/Change_Graphics_Benches.xml). Retargeted to FueledStove. -->
   <Operation Class="PatchOperationConditional">
     <success>Always</success>
-    <xpath>/Defs/ThingDef[defName="DankPyon_RusticCookingTable"]/researchPrerequisites</xpath>
+    <xpath>/Defs/ThingDef[defName="FueledStove"]/researchPrerequisites</xpath>
     <match Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationReplace">
-          <xpath>/Defs/ThingDef[defName="DankPyon_RusticCookingTable"]/researchPrerequisites</xpath>
+          <xpath>/Defs/ThingDef[defName="FueledStove"]/researchPrerequisites</xpath>
           <value>
             <researchPrerequisites>
               <li>DankPyon_BasicCooking</li>
@@ -124,7 +127,7 @@
     <nomatch Class="PatchOperationSequence">
       <operations>
         <li Class="PatchOperationAdd">
-          <xpath>/Defs/ThingDef[defName="DankPyon_RusticCookingTable"]</xpath>
+          <xpath>/Defs/ThingDef[defName="FueledStove"]</xpath>
           <value>
             <researchPrerequisites>
               <li>DankPyon_BasicCooking</li>
@@ -136,7 +139,7 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
-    <xpath>Defs/ThingDef[defName="DankPyon_RusticCookingTable"]/label</xpath>
+    <xpath>Defs/ThingDef[defName="FueledStove"]/label</xpath>
     <value>
       <label>basic cooking table</label>
     </value>
